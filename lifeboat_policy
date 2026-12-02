@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Lifeboat Navigation</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #656d76;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --notice-bg: #fff8c5;
+      --notice-border: #d4a72c;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --notice-bg: rgba(187, 128, 9, 0.15);
+        --notice-border: #9e6a03;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.25;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0;
+      margin-bottom: 1.75rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      margin: 0.85rem 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .safety-notice {
+      background-color: var(--notice-bg);
+      border-left: 4px solid var(--notice-border);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      margin: 2rem 0;
+    }
+
+    .safety-notice h2 {
+      margin-top: 0;
+    }
+
+    .safety-notice p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Lifeboat Navigation</h1>
+    <p class="updated">Last updated: 25 November 2026</p>
+
+    <p>Lifeboat Navigation is a paid app built by me, Sybe. This policy explains what the app does, and does not do, with your information.</p>
+
+    <h2>What I collect</h2>
+    <p>Nothing. The app has no accounts, no sign-in, no advertising and no analytics. I do not collect, store, share or sell any personal information. The app does not use your location, contacts, photos, camera or microphone.</p>
+
+    <h2>What you type into the app</h2>
+    <p>The positions, times and sextant readings you enter are used only to do the calculation on your device. The app keeps your last dead-reckoning position and last waypoint on your phone so it can show them next time you open it. This information never leaves your device, is never sent to me or anyone else, and is deleted when you uninstall the app.</p>
+
+    <h2>Internet</h2>
+    <p>The app works on its own and does not connect to the internet or to any server. The only exception is the Buy button on the Donate page, which opens the Google Play Store in your web browser; Google's own privacy policy applies there.</p>
+
+    <h2>Log data and crash information</h2>
+    <p>I do not collect log or crash data from the app. If you installed the app from Google Play, Google may collect usage and crash information about the app under its own policies.</p>
+
+    <h2>Security</h2>
+    <p>The only information the app keeps is your last DR position and waypoint, stored on your own phone. Nothing is sent to me, so there is no personal data held by me that could be lost or leaked. Your own phone's security protects anything on your device.</p>
+
+    <section class="safety-notice">
+      <h2>Safety notice</h2>
+      <p>Lifeboat Navigation is a navigation aid. It is not a replacement for GPS, a certified sextant and nautical almanac, charts, or proper navigation training.</p>
+      <p>Results are calculated with simplified formulas and standard assumptions (for example, standard atmospheric refraction), so they are approximate and may contain errors. The star data and the magnetic variation model (WMM-2025, valid until 2030) are updated with new versions of the app and become slightly less accurate between updates. A wrong value typed in will give a wrong result.</p>
+      <p>Always check your position by other means when you can. In an emergency, contact the coastguard or emergency services if you are able to.</p>
+      <p>You use the app at your own risk. To the extent the law allows, I accept no liability for loss, damage or injury arising from its use.</p>
+    </section>
+
+    <h2>Children's privacy</h2>
+    <p>The app is not directed at children under 13, and I do not knowingly collect personal information from anyone.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>I may update this policy from time to time. The new version will be posted on this page with a new "Last updated" date, and changes take effect when they are posted.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this policy, or want to report an error in the app's calculations, contact me at <a href="mailto:sybe.starkenburg@gmail.com">sybe.starkenburg@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
